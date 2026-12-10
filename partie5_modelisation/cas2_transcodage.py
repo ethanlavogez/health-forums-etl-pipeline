@@ -18,8 +18,20 @@ logger = logging.getLogger("transcodage")
 
 def transcoder(actes: pd.DataFrame, transcodage: pd.DataFrame, referentiel: pd.DataFrame) -> pd.DataFrame:
     """Renvoie les actes avec deux colonnes en plus : code_ref et id_ref (0 si le code local est inconnu)."""
-    # COMPLÉTEZ
-    ...
+    # code local -> code du référentiel (left : on garde tous les actes, même inconnus)
+    res = actes.merge(transcodage, on="code_acte_local", how="left")
+
+    # code du référentiel -> id_ref
+    res = res.merge(referentiel.rename(columns={"code": "code_ref"}), on="code_ref", how="left")
+
+    # codes inconnus : id_ref = 0 et WARN, sans planter
+    inconnus = res["id_ref"].isna()
+    if inconnus.any():
+        codes = sorted(res.loc[inconnus, "code_acte_local"].unique())
+        logger.warning(f"{inconnus.sum()} acte(s) non mappé(s), chargé(s) avec id_ref = 0 : {codes}")
+    res["id_ref"] = res["id_ref"].fillna(0).astype(int)
+
+    return res
 
 
 if __name__ == "__main__":
@@ -33,4 +45,3 @@ if __name__ == "__main__":
         if resultat is None:
             raise SystemExit("[À FAIRE] transcoder() ne renvoie rien : complétez-la.")
         print(resultat.to_string(index=False))
-    print("Question : dans OMOP, quelle table joue le rôle de votre table de transcodage ?")

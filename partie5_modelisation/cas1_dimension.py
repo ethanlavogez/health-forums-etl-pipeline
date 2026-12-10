@@ -13,8 +13,19 @@ def inserer_nouveautes(dimension: pd.DataFrame, flux: pd.DataFrame) -> pd.DataFr
     Étapes attendues : dédoublonner le flux, repérer les codes absents de la dimension,
     leur attribuer un identifiant qui suit le plus grand identifiant existant, concaténer.
     """
-    # COMPLÉTEZ
-    ...
+    # 1. un seul exemplaire de chaque code dans le flux
+    flux = flux.drop_duplicates(subset="code")
+
+    # 2. codes absents de la dimension = nouveautés
+    nouveaux = flux[~flux["code"].isin(dimension["code"])].copy()
+
+    # 3. identifiants à la suite du plus grand existant (jamais réutilisés ni modifiés)
+    depart = int(dimension["id_medicament"].max()) if not dimension.empty else 0
+    nouveaux["id_medicament"] = range(depart + 1, depart + 1 + len(nouveaux))
+
+    # 4. on ajoute sous la dimension existante, sans la toucher
+    return pd.concat([dimension, nouveaux[["id_medicament", "intitule", "code"]]],
+                     ignore_index=True)
 
 
 if __name__ == "__main__":
@@ -28,4 +39,3 @@ if __name__ == "__main__":
     assert not resultat["code"].duplicated().any(), "Doublon de code dans la dimension"
     assert resultat.merge(dimension, on=["id_medicament", "intitule", "code"]).shape[0] == len(dimension), \
         "Un identifiant existant a changé"
-    print("Contrôles passés : quel identifiant ont reçu Med E et Med F ?")

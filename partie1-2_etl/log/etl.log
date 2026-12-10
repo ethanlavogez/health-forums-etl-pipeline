@@ -1,0 +1,168 @@
+[2026-12-10 15:28:00] [INFO] Test du logger
+[2026-12-10 15:33:46] [INFO] forum1.csv : 5 lignes lues
+[2026-12-10 15:35:26] [INFO] forum1.csv : 7 lignes lues
+[2026-12-10 15:35:26] [INFO] forum2.csv : 7 lignes lues
+[2026-12-10 15:42:25] [INFO] Début de l'ETL pour 2026-01-03
+[2026-12-10 15:42:25] [INFO] weedDetox_2026-01-03.csv : 188 lignes lues
+[2026-12-10 15:42:25] [INFO] 1 fichier(s) lu(s), 188 lignes au total
+[2026-12-10 15:42:25] [INFO] Fin de l'ETL pour 2026-01-03 : 188 nouvelle(s) ligne(s)
+[2026-12-10 15:42:25] [INFO] Début de l'ETL pour 2026-01-04
+[2026-12-10 15:42:25] [INFO] weedDetox_2026-01-04.csv : 188 lignes lues
+[2026-12-10 15:42:25] [INFO] 1 fichier(s) lu(s), 188 lignes au total
+[2026-12-10 15:42:25] [WARN] weedDetox : aucune ligne nouvelle
+[2026-12-10 15:42:25] [INFO] Fin de l'ETL pour 2026-01-04 : 0 nouvelle(s) ligne(s)
+[2026-12-10 15:42:25] [INFO] Début de l'ETL pour 2026-01-05
+[2026-12-10 15:42:25] [INFO] addiction_2026-01-05.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] ADHD_2026-01-05.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] BPD_2026-01-05.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] stopbullying_2026-01-05.csv : 72 lignes lues
+[2026-12-10 15:42:25] [INFO] weedDetox_2026-01-05.csv : 189 lignes lues
+[2026-12-10 15:42:25] [INFO] 5 fichier(s) lu(s), 3261 lignes au total
+[2026-12-10 15:42:25] [INFO] Fin de l'ETL pour 2026-01-05 : 3073 nouvelle(s) ligne(s)
+[2026-12-10 15:42:25] [INFO] Début de l'ETL pour 2026-01-06
+[2026-12-10 15:42:25] [INFO] addiction_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] ADHD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] BPD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] mentalhealth_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] stopbullying_2026-01-06.csv : 72 lignes lues
+[2026-12-10 15:42:25] [INFO] weedDetox_2026-01-06.csv : 189 lignes lues
+[2026-12-10 15:42:25] [INFO] zoloft_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:25] [INFO] 7 fichier(s) lu(s), 5261 lignes au total
+[2026-12-10 15:42:26] [WARN] weedDetox : aucune ligne nouvelle
+[2026-12-10 15:42:26] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:42:26] [INFO] Fin de l'ETL pour 2026-01-06 : 2274 nouvelle(s) ligne(s)
+[2026-12-10 15:42:26] [INFO] Début de l'ETL pour 2026-01-07
+[2026-12-10 15:42:26] [INFO] addiction_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] ADHD_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] BPD_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] mentalhealth_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] stopbullying_2026-01-07.csv : 72 lignes lues
+[2026-12-10 15:42:26] [INFO] weedDetox_2026-01-07.csv : 190 lignes lues
+[2026-12-10 15:42:26] [INFO] zoloft_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] 7 fichier(s) lu(s), 5262 lignes au total
+[2026-12-10 15:42:26] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:42:26] [INFO] Fin de l'ETL pour 2026-01-07 : 607 nouvelle(s) ligne(s)
+[2026-12-10 15:42:26] [INFO] Début de l'ETL pour 2026-01-08
+[2026-12-10 15:42:26] [INFO] addiction_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] ADHD_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] BPD_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] mentalhealth_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] stopbullying_2026-01-08.csv : 72 lignes lues
+[2026-12-10 15:42:26] [INFO] zoloft_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] 6 fichier(s) lu(s), 5072 lignes au total
+[2026-12-10 15:42:26] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:42:26] [INFO] Fin de l'ETL pour 2026-01-08 : 539 nouvelle(s) ligne(s)
+[2026-12-10 15:42:26] [INFO] Début de l'ETL pour 2026-01-09
+[2026-12-10 15:42:26] [INFO] addiction_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] ADHD_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] BPD_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] mentalhealth_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] stopbullying_2026-01-09.csv : 73 lignes lues
+[2026-12-10 15:42:26] [INFO] zoloft_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:42:26] [INFO] 6 fichier(s) lu(s), 5073 lignes au total
+[2026-12-10 15:42:27] [INFO] Fin de l'ETL pour 2026-01-09 : 568 nouvelle(s) ligne(s)
+[2026-12-10 15:42:27] [INFO] Début de l'ETL pour 2026-01-10
+[2026-12-10 15:42:27] [INFO] mentalhealth_2026-01-10.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] zoloft_2026-01-10.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] 2 fichier(s) lu(s), 2000 lignes au total
+[2026-12-10 15:42:27] [INFO] Fin de l'ETL pour 2026-01-10 : 33 nouvelle(s) ligne(s)
+[2026-12-10 15:42:27] [INFO] Début de l'ETL pour 2026-01-06
+[2026-12-10 15:42:27] [INFO] addiction_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] ADHD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] BPD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] mentalhealth_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] stopbullying_2026-01-06.csv : 72 lignes lues
+[2026-12-10 15:42:27] [INFO] weedDetox_2026-01-06.csv : 189 lignes lues
+[2026-12-10 15:42:27] [INFO] zoloft_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:42:27] [INFO] 7 fichier(s) lu(s), 5261 lignes au total
+[2026-12-10 15:42:27] [WARN] addiction : aucune ligne nouvelle
+[2026-12-10 15:42:27] [WARN] mentalhealth : aucune ligne nouvelle
+[2026-12-10 15:42:27] [WARN] BPD : aucune ligne nouvelle
+[2026-12-10 15:42:27] [WARN] zoloft : aucune ligne nouvelle
+[2026-12-10 15:42:27] [WARN] weedDetox : aucune ligne nouvelle
+[2026-12-10 15:42:27] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:42:27] [WARN] ADHD : aucune ligne nouvelle
+[2026-12-10 15:42:27] [INFO] Fin de l'ETL pour 2026-01-06 : 0 nouvelle(s) ligne(s)
+[2026-12-10 15:49:11] [INFO] Début de l'ETL pour 2026-01-03 (exécution 20261210-154911-708)
+[2026-12-10 15:49:11] [INFO] weedDetox_2026-01-03.csv : 188 lignes lues
+[2026-12-10 15:49:11] [INFO] 1 fichier(s) lu(s), 188 lignes au total
+[2026-12-10 15:49:11] [INFO] Fin de l'ETL pour 2026-01-03 : 188 nouvelle(s) ligne(s)
+[2026-12-10 15:49:11] [INFO] Début de l'ETL pour 2026-01-04 (exécution 20261210-154911-733)
+[2026-12-10 15:49:11] [INFO] weedDetox_2026-01-04.csv : 188 lignes lues
+[2026-12-10 15:49:11] [INFO] 1 fichier(s) lu(s), 188 lignes au total
+[2026-12-10 15:49:11] [WARN] weedDetox : aucune ligne nouvelle
+[2026-12-10 15:49:11] [INFO] Fin de l'ETL pour 2026-01-04 : 0 nouvelle(s) ligne(s)
+[2026-12-10 15:49:11] [INFO] Début de l'ETL pour 2026-01-05 (exécution 20261210-154911-774)
+[2026-12-10 15:49:11] [INFO] addiction_2026-01-05.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] ADHD_2026-01-05.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] BPD_2026-01-05.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] stopbullying_2026-01-05.csv : 72 lignes lues
+[2026-12-10 15:49:11] [INFO] weedDetox_2026-01-05.csv : 189 lignes lues
+[2026-12-10 15:49:11] [INFO] 5 fichier(s) lu(s), 3261 lignes au total
+[2026-12-10 15:49:11] [INFO] Fin de l'ETL pour 2026-01-05 : 3073 nouvelle(s) ligne(s)
+[2026-12-10 15:49:11] [INFO] Début de l'ETL pour 2026-01-06 (exécution 20261210-154911-951)
+[2026-12-10 15:49:11] [INFO] addiction_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] ADHD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] BPD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] mentalhealth_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:11] [INFO] stopbullying_2026-01-06.csv : 72 lignes lues
+[2026-12-10 15:49:11] [INFO] weedDetox_2026-01-06.csv : 189 lignes lues
+[2026-12-10 15:49:12] [INFO] zoloft_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] 7 fichier(s) lu(s), 5261 lignes au total
+[2026-12-10 15:49:12] [WARN] weedDetox : aucune ligne nouvelle
+[2026-12-10 15:49:12] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:49:12] [INFO] Fin de l'ETL pour 2026-01-06 : 2274 nouvelle(s) ligne(s)
+[2026-12-10 15:49:12] [INFO] Début de l'ETL pour 2026-01-07 (exécution 20261210-154912-206)
+[2026-12-10 15:49:12] [INFO] addiction_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] ADHD_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] BPD_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] mentalhealth_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] stopbullying_2026-01-07.csv : 72 lignes lues
+[2026-12-10 15:49:12] [INFO] weedDetox_2026-01-07.csv : 190 lignes lues
+[2026-12-10 15:49:12] [INFO] zoloft_2026-01-07.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] 7 fichier(s) lu(s), 5262 lignes au total
+[2026-12-10 15:49:12] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:49:12] [INFO] Fin de l'ETL pour 2026-01-07 : 607 nouvelle(s) ligne(s)
+[2026-12-10 15:49:12] [INFO] Début de l'ETL pour 2026-01-08 (exécution 20261210-154912-451)
+[2026-12-10 15:49:12] [INFO] addiction_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] ADHD_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] BPD_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] mentalhealth_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] stopbullying_2026-01-08.csv : 72 lignes lues
+[2026-12-10 15:49:12] [INFO] zoloft_2026-01-08.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] 6 fichier(s) lu(s), 5072 lignes au total
+[2026-12-10 15:49:12] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:49:12] [INFO] Fin de l'ETL pour 2026-01-08 : 539 nouvelle(s) ligne(s)
+[2026-12-10 15:49:12] [INFO] Début de l'ETL pour 2026-01-09 (exécution 20261210-154912-711)
+[2026-12-10 15:49:12] [INFO] addiction_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] ADHD_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] BPD_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] mentalhealth_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] stopbullying_2026-01-09.csv : 73 lignes lues
+[2026-12-10 15:49:12] [INFO] zoloft_2026-01-09.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] 6 fichier(s) lu(s), 5073 lignes au total
+[2026-12-10 15:49:12] [INFO] Fin de l'ETL pour 2026-01-09 : 568 nouvelle(s) ligne(s)
+[2026-12-10 15:49:12] [INFO] Début de l'ETL pour 2026-01-10 (exécution 20261210-154912-983)
+[2026-12-10 15:49:12] [INFO] mentalhealth_2026-01-10.csv : 1000 lignes lues
+[2026-12-10 15:49:12] [INFO] zoloft_2026-01-10.csv : 1000 lignes lues
+[2026-12-10 15:49:13] [INFO] 2 fichier(s) lu(s), 2000 lignes au total
+[2026-12-10 15:49:13] [INFO] Fin de l'ETL pour 2026-01-10 : 33 nouvelle(s) ligne(s)
+[2026-12-10 15:49:13] [INFO] Début de l'ETL pour 2026-01-06 (exécution 20261210-154913-222)
+[2026-12-10 15:49:13] [INFO] addiction_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:13] [INFO] ADHD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:13] [INFO] BPD_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:13] [INFO] mentalhealth_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:13] [INFO] stopbullying_2026-01-06.csv : 72 lignes lues
+[2026-12-10 15:49:13] [INFO] weedDetox_2026-01-06.csv : 189 lignes lues
+[2026-12-10 15:49:13] [INFO] zoloft_2026-01-06.csv : 1000 lignes lues
+[2026-12-10 15:49:13] [INFO] 7 fichier(s) lu(s), 5261 lignes au total
+[2026-12-10 15:49:13] [WARN] addiction : aucune ligne nouvelle
+[2026-12-10 15:49:13] [WARN] mentalhealth : aucune ligne nouvelle
+[2026-12-10 15:49:13] [WARN] BPD : aucune ligne nouvelle
+[2026-12-10 15:49:13] [WARN] zoloft : aucune ligne nouvelle
+[2026-12-10 15:49:13] [WARN] weedDetox : aucune ligne nouvelle
+[2026-12-10 15:49:13] [WARN] stopbullying : aucune ligne nouvelle
+[2026-12-10 15:49:13] [WARN] ADHD : aucune ligne nouvelle
+[2026-12-10 15:49:13] [INFO] Fin de l'ETL pour 2026-01-06 : 0 nouvelle(s) ligne(s)
+[2026-12-10 15:49:29] [INFO] Début de l'ETL pour 2026-01-11 (exécution 20261210-154929-103)
+[2026-12-10 15:49:29] [ERROR] Échec de l'ETL pour 2026-01-11 : Dossier introuvable : ..\data\2026-01-11
